@@ -1,0 +1,11 @@
+# goal
+geometry_msgs/PoseStamped target
+string target_map
+
+# result
+bool success
+string message
+
+# feedback
+float32 progress
+string status

@@ -1,0 +1,3 @@
+<launch>
+<node pkg="anscer_wormhole" type="multi_map_nav_server" name="multi_map_nav_server" output="screen"/>
+</launch>

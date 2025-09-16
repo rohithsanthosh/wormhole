@@ -1,0 +1,6 @@
+<launch>
+<arg name="map_yaml" default="$(find anscer_wormhole)/maps/room1.yaml"/>
+<node pkg="amcl" type="amcl" name="amcl" output="screen">
+<!-- add params here if needed -->
+</node>
+</launch>
